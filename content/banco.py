@@ -1,5 +1,9 @@
 # Banco de conteúdo do @1homemdeverdade_
-# Formato: (id, pilar, frase, palavra_destaque)  |  históricas: (id, "H", frase, autor)
+# Formato FRASES: (id, pilar, frase até 20 palavras, palavra_destaque que aparece na frase)
+# Pilares: P=pai, L=liderança da casa, M=mulher/casamento, C=caráter/disciplina, B=pertencimento
+# HISTORICAS: (id, frase, autor) — só citações de autoria verificada, tradução livre
+# CARROSSEIS: (id, pilar, título, subtítulo, [5 itens curtos], legenda_opcional)
+# Novos ids continuam a numeração (P18, L15, M17, C24, B11, H16, K08...). Nunca reutilize um id.
 import json, os
 
 FRASES = [
@@ -157,7 +161,7 @@ if __name__ == "__main__":
     out = {
         "frases": [dict(id=i, pilar=p, texto=t, destaque=d) for i, p, t, d in FRASES],
         "historicas": [dict(id=i, pilar="H", texto=t, autor=a) for i, t, a in HISTORICAS],
-        "carrosseis": [dict(id=i, pilar=p, titulo=t, subtitulo=s, itens=it) for i, p, t, s, it in CARROSSEIS],
+        "carrosseis": [dict(id=c[0], pilar=c[1], titulo=c[2], subtitulo=c[3], itens=c[4], legenda=(c[5] if len(c) > 5 else None)) for c in CARROSSEIS],
     }
     for f in out["frases"]:
         assert len(f["texto"].split()) <= 20, f

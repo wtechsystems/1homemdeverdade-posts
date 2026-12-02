@@ -585,7 +585,8 @@
     "Elogia ela na frente dos filhos. Eles estão aprendendo o que é amor.",
     "Larga o celular quando ela fala. Escutar é a forma mais rara de respeito.",
     "Defende ela em público, sempre. Nunca a transforma em piada."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K02",
@@ -598,7 +599,8 @@
     "Se palavra tem valor: olhando quantas promessas você cumpre.",
     "O que é prioridade: olhando para onde vai o seu tempo.",
     "Como um homem erra: olhando se você pede desculpas."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K03",
@@ -611,7 +613,8 @@
     "Você não sabe o nome do melhor amigo do seu filho.",
     "Você só aparece para corrigir, nunca para brincar.",
     "O jantar é em silêncio, cada um no seu celular."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K04",
@@ -624,7 +627,8 @@
     "RESPIRE. Inspire em 4 segundos, segure 4, solte em 6. Repita 5 vezes.",
     "AJA. Volte e trate do problema, não da pessoa.",
     "Raiva controlada é força. Raiva descontrolada é destruição."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K05",
@@ -637,7 +641,8 @@
     "Não fale mal de quem não está presente.",
     "Chegue antes do horário. Pontualidade é respeito.",
     "Admita quando errar. Honra não é nunca errar."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K06",
@@ -650,7 +655,8 @@
     "Abraço de 20 segundos ao sair e ao chegar.",
     "Celular fora da cama. A última conversa do dia é com ela.",
     "Pergunte: \"O que eu posso fazer para você se sentir amada?\" E faça."
-   ]
+   ],
+   "legenda": null
   },
   {
    "id": "K07",
@@ -663,7 +669,8 @@
     "Trabalha com dedicação, e tem hora para parar.",
     "Dá 15 minutos de atenção inteira para cada filho.",
     "Termina o dia conversando com ela, não com a tela."
-   ]
+   ],
+   "legenda": null
   }
  ]
 }
