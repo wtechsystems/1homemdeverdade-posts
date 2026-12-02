@@ -1,0 +1,669 @@
+{
+ "frases": [
+  {
+   "id": "P01",
+   "pilar": "P",
+   "texto": "Seus filhos não vão lembrar do que você disse. Vão lembrar do que você fez.",
+   "destaque": "fez"
+  },
+  {
+   "id": "P02",
+   "pilar": "P",
+   "texto": "Pai de verdade cansa, mas não desiste. Chega em casa e ainda sorri.",
+   "destaque": "sorri"
+  },
+  {
+   "id": "P03",
+   "pilar": "P",
+   "texto": "O maior legado de um homem não fica no banco. Fica no caráter dos filhos.",
+   "destaque": "caráter"
+  },
+  {
+   "id": "P04",
+   "pilar": "P",
+   "texto": "Ninguém aplaude o pai que acorda às cinco. Mas a casa inteira depende dele.",
+   "destaque": "depende"
+  },
+  {
+   "id": "P05",
+   "pilar": "P",
+   "texto": "Seja o homem que você queria que seu filho tivesse como exemplo.",
+   "destaque": "exemplo"
+  },
+  {
+   "id": "P06",
+   "pilar": "P",
+   "texto": "Seu filho não precisa de um herói. Precisa de um pai que apareça.",
+   "destaque": "apareça"
+  },
+  {
+   "id": "P07",
+   "pilar": "P",
+   "texto": "O tempo que você não dá hoje, seu filho não vai cobrar amanhã. Vai só se acostumar.",
+   "destaque": "acostumar"
+  },
+  {
+   "id": "P08",
+   "pilar": "P",
+   "texto": "Quinze minutos de atenção inteira valem mais que um domingo inteiro no mesmo sofá.",
+   "destaque": "atenção"
+  },
+  {
+   "id": "P09",
+   "pilar": "P",
+   "texto": "Filho aprende a ser homem olhando como o pai trata a mãe.",
+   "destaque": "olhando"
+  },
+  {
+   "id": "P10",
+   "pilar": "P",
+   "texto": "Um dia ele vai parar de pedir para você brincar. Não deixe esse dia chegar cedo.",
+   "destaque": "brincar"
+  },
+  {
+   "id": "P11",
+   "pilar": "P",
+   "texto": "Pai presente não é o que está em casa. É o que está inteiro em casa.",
+   "destaque": "inteiro"
+  },
+  {
+   "id": "P12",
+   "pilar": "P",
+   "texto": "A filha aprende com o pai o que esperar de um homem.",
+   "destaque": "esperar"
+  },
+  {
+   "id": "P13",
+   "pilar": "P",
+   "texto": "Criança não lembra do presente caro. Lembra do pai que estava lá.",
+   "destaque": "lá"
+  },
+  {
+   "id": "P14",
+   "pilar": "P",
+   "texto": "O celular pode esperar. A infância do seu filho, não.",
+   "destaque": "infância"
+  },
+  {
+   "id": "P15",
+   "pilar": "P",
+   "texto": "Peça desculpas ao seu filho quando errar. Você está ensinando que homem assume.",
+   "destaque": "assume"
+  },
+  {
+   "id": "P16",
+   "pilar": "P",
+   "texto": "Pai firme corrige o erro. Pai sábio nunca ataca o valor do filho.",
+   "destaque": "valor"
+  },
+  {
+   "id": "P17",
+   "pilar": "P",
+   "texto": "Você é o primeiro homem que seu filho admira. Faça valer.",
+   "destaque": "admira"
+  },
+  {
+   "id": "L01",
+   "pilar": "L",
+   "texto": "Liderar a casa não é mandar. É ser o primeiro a servir e o último a reclamar.",
+   "destaque": "servir"
+  },
+  {
+   "id": "L02",
+   "pilar": "L",
+   "texto": "Um homem de verdade protege a família até de si mesmo.",
+   "destaque": "protege"
+  },
+  {
+   "id": "L03",
+   "pilar": "L",
+   "texto": "Quando tudo desaba, a família olha pra você. Esteja de pé.",
+   "destaque": "pé"
+  },
+  {
+   "id": "L04",
+   "pilar": "L",
+   "texto": "Seu lar é o reflexo da sua disciplina.",
+   "destaque": "disciplina"
+  },
+  {
+   "id": "L05",
+   "pilar": "L",
+   "texto": "Não é sobre ser o rei da casa. É sobre ser o alicerce dela.",
+   "destaque": "alicerce"
+  },
+  {
+   "id": "L06",
+   "pilar": "L",
+   "texto": "Líder de verdade assume o erro antes de procurar culpados.",
+   "destaque": "assume"
+  },
+  {
+   "id": "L07",
+   "pilar": "L",
+   "texto": "Grito não é autoridade. Exemplo é.",
+   "destaque": "Exemplo"
+  },
+  {
+   "id": "L08",
+   "pilar": "L",
+   "texto": "Quem lidera a casa é o primeiro a baixar o tom, não o último a calar.",
+   "destaque": "baixar"
+  },
+  {
+   "id": "L09",
+   "pilar": "L",
+   "texto": "A família não precisa de um chefe. Precisa de um homem que dê a direção.",
+   "destaque": "direção"
+  },
+  {
+   "id": "L10",
+   "pilar": "L",
+   "texto": "Decisão difícil é trabalho de homem. Não deixe o peso cair só nas costas dela.",
+   "destaque": "peso"
+  },
+  {
+   "id": "L11",
+   "pilar": "L",
+   "texto": "Homem que sabe para onde vai leva a família junto.",
+   "destaque": "junto"
+  },
+  {
+   "id": "L12",
+   "pilar": "L",
+   "texto": "Proteger a casa começa por proteger a paz dentro dela.",
+   "destaque": "paz"
+  },
+  {
+   "id": "L13",
+   "pilar": "L",
+   "texto": "Não espere ser cobrado. Homem de verdade vê o que precisa ser feito e faz.",
+   "destaque": "faz"
+  },
+  {
+   "id": "L14",
+   "pilar": "L",
+   "texto": "Insegurança com voz grossa não é liderança.",
+   "destaque": "liderança"
+  },
+  {
+   "id": "M01",
+   "pilar": "M",
+   "texto": "Mulher bem tratada não precisa pedir respeito. Ela simplesmente recebe.",
+   "destaque": "respeito"
+  },
+  {
+   "id": "M02",
+   "pilar": "M",
+   "texto": "Homem forte levanta a voz pela esposa, nunca contra ela.",
+   "destaque": "pela"
+  },
+  {
+   "id": "M03",
+   "pilar": "M",
+   "texto": "Ela não precisa de um príncipe. Precisa de um homem que cumpra a palavra.",
+   "destaque": "palavra"
+  },
+  {
+   "id": "M04",
+   "pilar": "M",
+   "texto": "Fidelidade não é falta de opção. É escolher a mesma mulher todo dia.",
+   "destaque": "escolher"
+  },
+  {
+   "id": "M05",
+   "pilar": "M",
+   "texto": "A forma como você trata sua esposa ensina sua filha o que aceitar.",
+   "destaque": "ensina"
+  },
+  {
+   "id": "M06",
+   "pilar": "M",
+   "texto": "Casamento não acaba numa grande traição. Acaba em mil pequenos descuidos.",
+   "destaque": "descuidos"
+  },
+  {
+   "id": "M07",
+   "pilar": "M",
+   "texto": "O que você fazia para conquistá-la é o que mantém ela ao seu lado.",
+   "destaque": "mantém"
+  },
+  {
+   "id": "M08",
+   "pilar": "M",
+   "texto": "Escutar sem olhar o celular é a forma mais rara de amor.",
+   "destaque": "Escutar"
+  },
+  {
+   "id": "M09",
+   "pilar": "M",
+   "texto": "Em público, você é o escudo dela. Nunca a piada.",
+   "destaque": "escudo"
+  },
+  {
+   "id": "M10",
+   "pilar": "M",
+   "texto": "Lavar a louça não é ajudar. É a sua parte.",
+   "destaque": "parte"
+  },
+  {
+   "id": "M11",
+   "pilar": "M",
+   "texto": "Elogie sua mulher na frente dos seus filhos. Eles estão aprendendo.",
+   "destaque": "Elogie"
+  },
+  {
+   "id": "M12",
+   "pilar": "M",
+   "texto": "Se você esconderia dela, já sabe a resposta.",
+   "destaque": "esconderia"
+  },
+  {
+   "id": "M13",
+   "pilar": "M",
+   "texto": "O silêncio num casamento é mais perigoso que a briga.",
+   "destaque": "silêncio"
+  },
+  {
+   "id": "M14",
+   "pilar": "M",
+   "texto": "Ela não quer um homem perfeito. Quer um homem presente.",
+   "destaque": "presente"
+  },
+  {
+   "id": "M15",
+   "pilar": "M",
+   "texto": "A última conversa do dia deveria ser com ela, não com a tela.",
+   "destaque": "ela"
+  },
+  {
+   "id": "M16",
+   "pilar": "M",
+   "texto": "Volte a namorar a sua esposa. Ela ainda é a mulher que você escolheu.",
+   "destaque": "namorar"
+  },
+  {
+   "id": "C01",
+   "pilar": "C",
+   "texto": "Palavra de homem não precisa de contrato.",
+   "destaque": "contrato"
+  },
+  {
+   "id": "C02",
+   "pilar": "C",
+   "texto": "Disciplina é fazer o certo quando ninguém está olhando.",
+   "destaque": "ninguém"
+  },
+  {
+   "id": "C03",
+   "pilar": "C",
+   "texto": "Homem que controla a raiva já venceu a batalha mais difícil.",
+   "destaque": "raiva"
+  },
+  {
+   "id": "C04",
+   "pilar": "C",
+   "texto": "Seja firme como pedra e justo como balança.",
+   "destaque": "justo"
+  },
+  {
+   "id": "C05",
+   "pilar": "C",
+   "texto": "Chorar não te faz fraco. Abandonar quem depende de você, sim.",
+   "destaque": "Abandonar"
+  },
+  {
+   "id": "C06",
+   "pilar": "C",
+   "texto": "Cada promessa quebrada consigo mesmo ensina que sua palavra não vale nada.",
+   "destaque": "palavra"
+  },
+  {
+   "id": "C07",
+   "pilar": "C",
+   "texto": "Disciplina não é força de vontade. É decidir antes para não negociar depois.",
+   "destaque": "decidir"
+  },
+  {
+   "id": "C08",
+   "pilar": "C",
+   "texto": "Prometa menos. Cumpra mais.",
+   "destaque": "Cumpra"
+  },
+  {
+   "id": "C09",
+   "pilar": "C",
+   "texto": "Falhou um dia? Não falhe dois.",
+   "destaque": "dois"
+  },
+  {
+   "id": "C10",
+   "pilar": "C",
+   "texto": "O homem que não domina a si mesmo não domina nada.",
+   "destaque": "domina"
+  },
+  {
+   "id": "C11",
+   "pilar": "C",
+   "texto": "Força serve para proteger os fracos, nunca para humilhá-los.",
+   "destaque": "proteger"
+  },
+  {
+   "id": "C12",
+   "pilar": "C",
+   "texto": "Honra não é nunca errar. É assumir quando erra.",
+   "destaque": "assumir"
+  },
+  {
+   "id": "C13",
+   "pilar": "C",
+   "texto": "Quem fala dos outros para você vai falar de você para os outros.",
+   "destaque": "você"
+  },
+  {
+   "id": "C14",
+   "pilar": "C",
+   "texto": "Você se torna parecido com os homens com quem anda.",
+   "destaque": "anda"
+  },
+  {
+   "id": "C15",
+   "pilar": "C",
+   "texto": "Cuidar do corpo não é vaidade. É dever com quem depende de você.",
+   "destaque": "dever"
+  },
+  {
+   "id": "C16",
+   "pilar": "C",
+   "texto": "Uma vitória antes das 8h muda o resto do dia.",
+   "destaque": "vitória"
+  },
+  {
+   "id": "C17",
+   "pilar": "C",
+   "texto": "Homem cansado é homem irritado. Durma como quem tem uma família para cuidar.",
+   "destaque": "Durma"
+  },
+  {
+   "id": "C18",
+   "pilar": "C",
+   "texto": "Seu valor não está no seu salário. Está na forma como você trabalha.",
+   "destaque": "trabalha"
+  },
+  {
+   "id": "C19",
+   "pilar": "C",
+   "texto": "Avise antes de falhar. Nunca depois.",
+   "destaque": "antes"
+  },
+  {
+   "id": "C20",
+   "pilar": "C",
+   "texto": "A emoção pode ir no carro. Só não deixe ela pegar o volante.",
+   "destaque": "volante"
+  },
+  {
+   "id": "C21",
+   "pilar": "C",
+   "texto": "Nada que vale a pena dizer precisa ser dito no calor da raiva.",
+   "destaque": "raiva"
+  },
+  {
+   "id": "C22",
+   "pilar": "C",
+   "texto": "Trabalhe para viver. Não viva só para trabalhar.",
+   "destaque": "viver"
+  },
+  {
+   "id": "C23",
+   "pilar": "C",
+   "texto": "Construa algo que dure mais do que você.",
+   "destaque": "dure"
+  },
+  {
+   "id": "B01",
+   "pilar": "B",
+   "texto": "Se você é o primeiro a acordar e o último a dormir, esse post é pra você.",
+   "destaque": "você"
+  },
+  {
+   "id": "B02",
+   "pilar": "B",
+   "texto": "Homem que trabalha calado e sustenta a casa sem reclamar: eu te vejo.",
+   "destaque": "vejo"
+  },
+  {
+   "id": "B03",
+   "pilar": "B",
+   "texto": "Comenta \"presente\" se você está construindo algo que vai durar mais que você.",
+   "destaque": "presente"
+  },
+  {
+   "id": "B04",
+   "pilar": "B",
+   "texto": "Ninguém viu o quanto você aguentou este ano. Mas sua família está de pé por sua causa.",
+   "destaque": "pé"
+  },
+  {
+   "id": "B05",
+   "pilar": "B",
+   "texto": "Para o pai que chega cansado e ainda pergunta: \"como foi seu dia?\"",
+   "destaque": "cansado"
+  },
+  {
+   "id": "B06",
+   "pilar": "B",
+   "texto": "Se você teve que aprender a ser homem sozinho, você está quebrando um ciclo.",
+   "destaque": "ciclo"
+  },
+  {
+   "id": "B07",
+   "pilar": "B",
+   "texto": "Para quem não teve pai presente e jurou ser diferente: continue.",
+   "destaque": "continue"
+  },
+  {
+   "id": "B08",
+   "pilar": "B",
+   "texto": "Você não é o homem que seu pai foi. É o homem que decidiu ser.",
+   "destaque": "decidiu"
+  },
+  {
+   "id": "B09",
+   "pilar": "B",
+   "texto": "Marca aqui um homem que cumpre o que promete.",
+   "destaque": "cumpre"
+  },
+  {
+   "id": "B10",
+   "pilar": "B",
+   "texto": "Tem homem que não fala de amor. Mostra todo dia, às cinco da manhã.",
+   "destaque": "Mostra"
+  }
+ ],
+ "historicas": [
+  {
+   "id": "H01",
+   "pilar": "H",
+   "texto": "Não perca mais tempo discutindo como deve ser um homem bom. Seja um.",
+   "autor": "Marco Aurélio"
+  },
+  {
+   "id": "H02",
+   "pilar": "H",
+   "texto": "O preço da grandeza é a responsabilidade.",
+   "autor": "Winston Churchill"
+  },
+  {
+   "id": "H03",
+   "pilar": "H",
+   "texto": "O maior remédio para a raiva é a demora.",
+   "autor": "Sêneca"
+  },
+  {
+   "id": "H04",
+   "pilar": "H",
+   "texto": "Quem vence os outros é forte. Quem vence a si mesmo é poderoso.",
+   "autor": "Lao-Tsé"
+  },
+  {
+   "id": "H05",
+   "pilar": "H",
+   "texto": "Se não é certo, não faça. Se não é verdade, não diga.",
+   "autor": "Marco Aurélio"
+  },
+  {
+   "id": "H06",
+   "pilar": "H",
+   "texto": "Enquanto adiamos, a vida passa correndo.",
+   "autor": "Sêneca"
+  },
+  {
+   "id": "H07",
+   "pilar": "H",
+   "texto": "Bem feito é melhor do que bem dito.",
+   "autor": "Benjamin Franklin"
+  },
+  {
+   "id": "H08",
+   "pilar": "H",
+   "texto": "Se queres ser amado, ama.",
+   "autor": "Sêneca"
+  },
+  {
+   "id": "H09",
+   "pilar": "H",
+   "texto": "Uma casa dividida contra si mesma não pode subsistir.",
+   "autor": "Abraham Lincoln"
+  },
+  {
+   "id": "H10",
+   "pilar": "H",
+   "texto": "Primeiro, diga a si mesmo quem você quer ser. Depois, faça o que precisa ser feito.",
+   "autor": "Epicteto"
+  },
+  {
+   "id": "H11",
+   "pilar": "H",
+   "texto": "Não é que tenhamos pouco tempo; é que desperdiçamos muito.",
+   "autor": "Sêneca"
+  },
+  {
+   "id": "H12",
+   "pilar": "H",
+   "texto": "Vencer a si mesmo é a primeira e a melhor de todas as vitórias.",
+   "autor": "Platão"
+  },
+  {
+   "id": "H13",
+   "pilar": "H",
+   "texto": "Não viva como se tivesse dez mil anos pela frente. Enquanto vive, enquanto pode, seja bom.",
+   "autor": "Marco Aurélio"
+  },
+  {
+   "id": "H14",
+   "pilar": "H",
+   "texto": "O homem superior é modesto no falar, mas excede nas ações.",
+   "autor": "Confúcio"
+  },
+  {
+   "id": "H15",
+   "pilar": "H",
+   "texto": "Longo é o caminho pelos preceitos; curto e eficaz, pelos exemplos.",
+   "autor": "Sêneca"
+  }
+ ],
+ "carrosseis": [
+  {
+   "id": "K01",
+   "pilar": "M",
+   "titulo": "5 coisas que um homem de verdade faz pela esposa",
+   "subtitulo": "sem ela precisar pedir",
+   "itens": [
+    "Manda mensagem no meio do dia sem pedir nada. Só para dizer que pensou nela.",
+    "Faz a parte dele da casa sem anunciar. Não é ajuda. É obrigação.",
+    "Elogia ela na frente dos filhos. Eles estão aprendendo o que é amor.",
+    "Larga o celular quando ela fala. Escutar é a forma mais rara de respeito.",
+    "Defende ela em público, sempre. Nunca a transforma em piada."
+   ]
+  },
+  {
+   "id": "K02",
+   "pilar": "P",
+   "titulo": "O que seu filho aprende te observando",
+   "subtitulo": "sem você dizer uma palavra",
+   "itens": [
+    "Como tratar uma mulher: olhando como você trata a mãe dele.",
+    "Como lidar com a raiva: olhando o que você faz quando explode.",
+    "Se palavra tem valor: olhando quantas promessas você cumpre.",
+    "O que é prioridade: olhando para onde vai o seu tempo.",
+    "Como um homem erra: olhando se você pede desculpas."
+   ]
+  },
+  {
+   "id": "K03",
+   "pilar": "P",
+   "titulo": "5 sinais de que você virou um pai ausente",
+   "subtitulo": "mesmo estando dentro de casa",
+   "itens": [
+    "Você chega e vai direto para a tela.",
+    "\"Agora não\" virou sua resposta padrão.",
+    "Você não sabe o nome do melhor amigo do seu filho.",
+    "Você só aparece para corrigir, nunca para brincar.",
+    "O jantar é em silêncio, cada um no seu celular."
+   ]
+  },
+  {
+   "id": "K04",
+   "pilar": "C",
+   "titulo": "Como não explodir dentro de casa",
+   "subtitulo": "o método P.A.R.A.",
+   "itens": [
+    "PARE. Não fale nada por alguns segundos. Nada que vale a pena precisa ser dito na hora.",
+    "AFASTE-SE. \"Vou dar uma volta e já conversamos.\" Sair também é atitude de homem.",
+    "RESPIRE. Inspire em 4 segundos, segure 4, solte em 6. Repita 5 vezes.",
+    "AJA. Volte e trate do problema, não da pessoa.",
+    "Raiva controlada é força. Raiva descontrolada é destruição."
+   ]
+  },
+  {
+   "id": "K05",
+   "pilar": "C",
+   "titulo": "As 5 regras da palavra de um homem",
+   "subtitulo": "que quase ninguém cumpre",
+   "itens": [
+    "Prometa menos e cumpra mais. Se não tem certeza, não diga \"pode deixar\".",
+    "Avise antes de falhar. Nunca depois do prazo.",
+    "Não fale mal de quem não está presente.",
+    "Chegue antes do horário. Pontualidade é respeito.",
+    "Admita quando errar. Honra não é nunca errar."
+   ]
+  },
+  {
+   "id": "K06",
+   "pilar": "M",
+   "titulo": "Seu casamento esfriou?",
+   "subtitulo": "comece por aqui",
+   "itens": [
+    "Reconheça a sua parte sem acusar: \"a gente se afastou e eu quero mudar.\"",
+    "Volte a namorar. Um encontro por semana, nem que seja um café.",
+    "Abraço de 20 segundos ao sair e ao chegar.",
+    "Celular fora da cama. A última conversa do dia é com ela.",
+    "Pergunte: \"O que eu posso fazer para você se sentir amada?\" E faça."
+   ]
+  },
+  {
+   "id": "K07",
+   "pilar": "L",
+   "titulo": "A rotina do homem que lidera a casa",
+   "subtitulo": "simples, e por isso rara",
+   "itens": [
+    "Acorda no mesmo horário. Sem soneca, sem negociar.",
+    "Conquista uma vitória antes das 8h.",
+    "Trabalha com dedicação, e tem hora para parar.",
+    "Dá 15 minutos de atenção inteira para cada filho.",
+    "Termina o dia conversando com ela, não com a tela."
+   ]
+  }
+ ]
+}
