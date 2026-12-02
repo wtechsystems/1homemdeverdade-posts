@@ -573,6 +573,155 @@
    "autor": "Sêneca"
   }
  ],
+ "reels": [
+  {
+   "id": "R01",
+   "pilar": "R",
+   "texto": "Não perca mais tempo discutindo como deve ser um homem bom. Seja um.",
+   "autor": "Marco Aurélio",
+   "destaque": "Seja um."
+  },
+  {
+   "id": "R02",
+   "pilar": "R",
+   "texto": "Sofremos mais na imaginação do que na realidade.",
+   "autor": "Sêneca",
+   "destaque": "imaginação"
+  },
+  {
+   "id": "R03",
+   "pilar": "R",
+   "texto": "A melhor vingança é não ser como quem te feriu.",
+   "autor": "Marco Aurélio",
+   "destaque": "não ser como quem te feriu."
+  },
+  {
+   "id": "R04",
+   "pilar": "R",
+   "texto": "Ver o que é certo e não fazê-lo é falta de coragem.",
+   "autor": "Confúcio",
+   "destaque": "falta de coragem."
+  },
+  {
+   "id": "R05",
+   "pilar": "R",
+   "texto": "O preço da grandeza é a responsabilidade.",
+   "autor": "Winston Churchill",
+   "destaque": "responsabilidade."
+  },
+  {
+   "id": "R06",
+   "pilar": "R",
+   "texto": "Quem domina o próprio espírito é melhor do que quem conquista uma cidade.",
+   "autor": "Rei Salomão",
+   "destaque": "domina o próprio espírito"
+  },
+  {
+   "id": "R07",
+   "pilar": "R",
+   "texto": "Não é que tenhamos pouco tempo; é que desperdiçamos muito.",
+   "autor": "Sêneca",
+   "destaque": "desperdiçamos muito."
+  },
+  {
+   "id": "R08",
+   "pilar": "R",
+   "texto": "O crédito pertence ao homem que está de fato na arena.",
+   "autor": "Theodore Roosevelt",
+   "destaque": "na arena."
+  },
+  {
+   "id": "R09",
+   "pilar": "R",
+   "texto": "Quem vence os outros é forte. Quem vence a si mesmo é poderoso.",
+   "autor": "Lao-Tsé",
+   "destaque": "vence a si mesmo"
+  },
+  {
+   "id": "R10",
+   "pilar": "R",
+   "texto": "Se não é certo, não faça. Se não é verdade, não diga.",
+   "autor": "Marco Aurélio",
+   "destaque": "não diga."
+  },
+  {
+   "id": "R11",
+   "pilar": "R",
+   "texto": "Enquanto adiamos, a vida passa correndo.",
+   "autor": "Sêneca",
+   "destaque": "passa correndo."
+  },
+  {
+   "id": "R12",
+   "pilar": "R",
+   "texto": "Uma casa dividida contra si mesma não pode subsistir.",
+   "autor": "Abraham Lincoln",
+   "destaque": "não pode subsistir."
+  },
+  {
+   "id": "R13",
+   "pilar": "R",
+   "texto": "Vencer a si mesmo é a primeira e a melhor de todas as vitórias.",
+   "autor": "Platão",
+   "destaque": "Vencer a si mesmo"
+  },
+  {
+   "id": "R14",
+   "pilar": "R",
+   "texto": "Primeiro, diga a si mesmo quem você quer ser. Depois, faça o que precisa ser feito.",
+   "autor": "Epicteto",
+   "destaque": "faça o que precisa ser feito."
+  },
+  {
+   "id": "R15",
+   "pilar": "R",
+   "texto": "Se queres ser amado, ama.",
+   "autor": "Sêneca",
+   "destaque": "ama."
+  },
+  {
+   "id": "R16",
+   "pilar": "R",
+   "texto": "Bem feito é melhor do que bem dito.",
+   "autor": "Benjamin Franklin",
+   "destaque": "Bem feito"
+  },
+  {
+   "id": "R17",
+   "pilar": "R",
+   "texto": "O maior remédio para a raiva é a demora.",
+   "autor": "Sêneca",
+   "destaque": "demora."
+  },
+  {
+   "id": "R18",
+   "pilar": "R",
+   "texto": "Ensina a criança no caminho em que deve andar, e mesmo quando envelhecer não se desviará dele.",
+   "autor": "Rei Salomão",
+   "destaque": "Ensina a criança"
+  },
+  {
+   "id": "R19",
+   "pilar": "R",
+   "texto": "Não viva como se tivesse dez mil anos pela frente. Enquanto vive, enquanto pode, seja bom.",
+   "autor": "Marco Aurélio",
+   "destaque": "seja bom."
+  },
+  {
+   "id": "R20",
+   "pilar": "R",
+   "texto": "O maior prêmio que a vida oferece é a chance de trabalhar duro num trabalho que vale a pena.",
+   "autor": "Theodore Roosevelt",
+   "destaque": "trabalhar duro"
+  },
+  {
+   "id": "R21",
+   "pilar": "R",
+   "texto": "Nenhum homem é livre se não é senhor de si mesmo.",
+   "autor": "Epicteto",
+   "destaque": "senhor de si mesmo."
+  }
+ ],
  "carrosseis": [
   {
    "id": "K01",

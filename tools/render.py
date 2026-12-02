@@ -51,7 +51,15 @@ def wrap(d, words, f, maxw):
 def draw_phrase(d, text, highlight, W, top, maxw, size, max_lines, fontf=PF_B, center=True):
     """Desenha frase com destaque dourado; devolve y final. Reduz a fonte se precisar."""
     words = text.split()
-    hl = {norm(h) for h in (highlight or "").split()}
+    hw = [norm(h) for h in (highlight or "").split()]
+    nw = [norm(w) for w in words]
+    marked = set()
+    if len(hw) > 1:  # expressão: destaca só a sequência exata (última ocorrência)
+        for i in range(len(nw) - len(hw), -1, -1):
+            if nw[i:i + len(hw)] == hw:
+                marked = set(range(i, i + len(hw))); break
+    if not marked and hw:
+        marked = {i for i, w in enumerate(nw) if w in set(hw)}
     while True:
         f = fontf(size)
         lines = wrap(d, words, f, maxw)
@@ -60,11 +68,13 @@ def draw_phrase(d, text, highlight, W, top, maxw, size, max_lines, fontf=PF_B, c
         size -= 4
     lh = int(size * 1.36)
     y = top
+    k = 0
     for line in lines:
         lw = d.textlength(" ".join(line), font=f, features=FEAT)
         x = (W - lw) / 2 if center else (W - maxw) / 2
         for w in line:
-            col = GOLD if norm(w) in hl else WHITE
+            col = GOLD if k in marked else WHITE
+            k += 1
             d.text((x, y), w, font=f, fill=col, features=FEAT)
             x += d.textlength(w + " ", font=f, features=FEAT)
         y += lh
@@ -209,4 +219,28 @@ def story_promo(text, highlight, out, seed=1):
     tw = d.textlength(t, font=fb)
     d.text(((W - tw) / 2, by + 32), t, font=fb, fill=(20, 18, 14))
     img = watermark(img, by + bhh + 50, size=30, alpha=180)
+    img.save(out, "JPEG", quality=92)
+
+
+def reel_cover(out, seed=3):
+    """Capa dos Reels: só o logotipo 1H (sem prévia da frase). 1080x1920, conteúdo dentro da área 4:5 central."""
+    W, H = 1080, 1920
+    img = background(W, H, seed, cy=0.5)
+    d = ImageDraw.Draw(img)
+    cx, cy, r = W / 2, H / 2 - 40, 210
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=GOLD, width=7)
+    f = MONO(210)
+    t1 = d.textlength("1", font=f); tw = d.textlength("1H", font=f)
+    bb = d.textbbox((0, 0), "1H", font=f)
+    yy = cy - (bb[1] + bb[3]) / 2
+    d.text((cx - tw / 2, yy), "1", font=f, fill=GOLD)
+    d.text((cx - tw / 2 + t1, yy), "H", font=f, fill=WHITE)
+    # título: "Um homem" em dourado + "citou" em branco
+    ft = PF_B(96)
+    a, b = "Um homem ", "citou"
+    wa = d.textlength(a, font=ft, features=FEAT); wb = d.textlength(b, font=ft, features=FEAT)
+    ty = cy + r + 60
+    d.text((cx - (wa + wb) / 2, ty), a, font=ft, fill=GOLD, features=FEAT)
+    d.text((cx - (wa + wb) / 2 + wa, ty), b, font=ft, fill=WHITE, features=FEAT)
+    d.line([(cx - 45, ty + 150), (cx + 45, ty + 150)], fill=GOLD, width=4)
     img.save(out, "JPEG", quality=92)

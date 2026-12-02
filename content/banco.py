@@ -3,7 +3,8 @@
 # Pilares: P=pai, L=liderança da casa, M=mulher/casamento, C=caráter/disciplina, B=pertencimento
 # HISTORICAS: (id, frase, autor) — só citações de autoria verificada, tradução livre
 # CARROSSEIS: (id, pilar, título, subtítulo, [5 itens curtos], legenda_opcional)
-# Novos ids continuam a numeração (P18, L15, M17, C24, B11, H16, K08...). Nunca reutilize um id.
+# REELS: (id, citação de impacto, autor, expressão_destaque) — veja a lista REELS no fim do arquivo
+# Novos ids continuam a numeração (P18, L15, M17, C24, B11, H16, R22, K08...). Nunca reutilize um id.
 import json, os
 
 FRASES = [
@@ -157,15 +158,44 @@ CARROSSEIS = [
    "Termina o dia conversando com ela, não com a tela."]),
 ]
 
+# REELS: citações de impacto para os Reels "Um homem citou" — (id, frase, autor, expressão_destaque)
+# Só autoria verificada, tradução livre. A expressão de destaque precisa existir na frase.
+REELS = [
+ ("R01","Não perca mais tempo discutindo como deve ser um homem bom. Seja um.","Marco Aurélio","Seja um."),
+ ("R02","Sofremos mais na imaginação do que na realidade.","Sêneca","imaginação"),
+ ("R03","A melhor vingança é não ser como quem te feriu.","Marco Aurélio","não ser como quem te feriu."),
+ ("R04","Ver o que é certo e não fazê-lo é falta de coragem.","Confúcio","falta de coragem."),
+ ("R05","O preço da grandeza é a responsabilidade.","Winston Churchill","responsabilidade."),
+ ("R06","Quem domina o próprio espírito é melhor do que quem conquista uma cidade.","Rei Salomão","domina o próprio espírito"),
+ ("R07","Não é que tenhamos pouco tempo; é que desperdiçamos muito.","Sêneca","desperdiçamos muito."),
+ ("R08","O crédito pertence ao homem que está de fato na arena.","Theodore Roosevelt","na arena."),
+ ("R09","Quem vence os outros é forte. Quem vence a si mesmo é poderoso.","Lao-Tsé","vence a si mesmo"),
+ ("R10","Se não é certo, não faça. Se não é verdade, não diga.","Marco Aurélio","não diga."),
+ ("R11","Enquanto adiamos, a vida passa correndo.","Sêneca","passa correndo."),
+ ("R12","Uma casa dividida contra si mesma não pode subsistir.","Abraham Lincoln","não pode subsistir."),
+ ("R13","Vencer a si mesmo é a primeira e a melhor de todas as vitórias.","Platão","Vencer a si mesmo"),
+ ("R14","Primeiro, diga a si mesmo quem você quer ser. Depois, faça o que precisa ser feito.","Epicteto","faça o que precisa ser feito."),
+ ("R15","Se queres ser amado, ama.","Sêneca","ama."),
+ ("R16","Bem feito é melhor do que bem dito.","Benjamin Franklin","Bem feito"),
+ ("R17","O maior remédio para a raiva é a demora.","Sêneca","demora."),
+ ("R18","Ensina a criança no caminho em que deve andar, e mesmo quando envelhecer não se desviará dele.","Rei Salomão","Ensina a criança"),
+ ("R19","Não viva como se tivesse dez mil anos pela frente. Enquanto vive, enquanto pode, seja bom.","Marco Aurélio","seja bom."),
+ ("R20","O maior prêmio que a vida oferece é a chance de trabalhar duro num trabalho que vale a pena.","Theodore Roosevelt","trabalhar duro"),
+ ("R21","Nenhum homem é livre se não é senhor de si mesmo.","Epicteto","senhor de si mesmo."),
+]
+
 if __name__ == "__main__":
     out = {
         "frases": [dict(id=i, pilar=p, texto=t, destaque=d) for i, p, t, d in FRASES],
         "historicas": [dict(id=i, pilar="H", texto=t, autor=a) for i, t, a in HISTORICAS],
+        "reels": [dict(id=i, pilar="R", texto=t, autor=a, destaque=d) for i, t, a, d in REELS],
         "carrosseis": [dict(id=c[0], pilar=c[1], titulo=c[2], subtitulo=c[3], itens=c[4], legenda=(c[5] if len(c) > 5 else None)) for c in CARROSSEIS],
     }
     for f in out["frases"]:
         assert len(f["texto"].split()) <= 20, f
         assert f["destaque"].lower() in f["texto"].lower(), f
+    for r in out["reels"]:
+        assert r["destaque"].lower() in r["texto"].lower(), r
     path = os.path.join(os.path.dirname(__file__), "banco.json")
     json.dump(out, open(path, "w"), ensure_ascii=False, indent=1)
-    print(len(out["frases"]), "frases,", len(out["historicas"]), "históricas,", len(out["carrosseis"]), "carrosséis")
+    print(len(out["frases"]), "frases,", len(out["historicas"]), "históricas,", len(out["reels"]), "reels,", len(out["carrosseis"]), "carrosséis")
