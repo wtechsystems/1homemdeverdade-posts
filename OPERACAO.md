@@ -9,7 +9,7 @@ Fuso: America/Sao_Paulo. Todas as horas da agenda estão em horário de Brasíli
    - `tipo` = `feed` → action `create_image_post`, params `{image_url: imagens[0], caption: legenda}`
    - `tipo` = `carrossel` → action `create_carousel_post`, params `{image_urls: imagens, caption: legenda}`
    - `tipo` = `story` → action `create_story`, params `{image_url: imagens[0]}`
-   - `tipo` = `reel` → action `create_video_post`, params `{video_url: imagens[0], cover_url: imagens[1], caption: legenda, share_to_feed: true}`
+   - `tipo` = `reel` → action `create_video_post`, params `{video_url: imagens[0], cover_url: imagens[1], caption: legenda, share_to_feed: true}`. Se falhar com erro claro de download/formato (nada publicado), tente uma única vez trocando o prefixo `https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/` por `https://wtechsystems.github.io/1homemdeverdade-posts/`.
    - Não passe `is_ai_generated` (as artes não são feitas por IA generativa).
    - **Nunca repita a chamada de um item que pode ter sido publicado.** Se a resposta vier ambígua, marque como `erro` e não tente de novo.
 3. Depois de cada sucesso: `python3 tools/marcar.py <id> publicado <media_id>`. Em caso de falha: `python3 tools/marcar.py <id> erro "<mensagem>"`.
