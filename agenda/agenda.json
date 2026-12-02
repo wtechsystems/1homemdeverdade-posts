@@ -117,6 +117,19 @@
   "media_id": "17869759380677125"
  },
  {
+  "id": "2026-12-02_validacao_reel",
+  "data": "2026-12-02",
+  "hora": "validacao",
+  "tipo": "reel",
+  "ref": "R09",
+  "imagens": [
+   "https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/reels/R09.mp4",
+   "https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/reels/capa-reel.jpg"
+  ],
+  "legenda": "Um homem citou. 🏛️\n\nLao-Tsé disse isso muito antes de você nascer. E continua sendo verdade.\n\nComenta \"EU\" se essa frase é pra você.\n\n📘 Protocolo 1 Homem de Verdade: 30 dias de ações práticas para se tornar o homem que sua família precisa. Link na bio.\n\n#foryou #fy #homemdeverdade #frasesmotivacionais #reflexao",
+  "status": "pendente"
+ },
+ {
   "id": "2026-12-03_0600_story",
   "data": "2026-12-03",
   "hora": "06:00",
