@@ -182,6 +182,23 @@ REELS = [
  ("R19","Não viva como se tivesse dez mil anos pela frente. Enquanto vive, enquanto pode, seja bom.","Marco Aurélio","seja bom."),
  ("R20","O maior prêmio que a vida oferece é a chance de trabalhar duro num trabalho que vale a pena.","Theodore Roosevelt","trabalhar duro"),
  ("R21","Nenhum homem é livre se não é senhor de si mesmo.","Epicteto","senhor de si mesmo."),
+ ("R22","Nenhum vento é favorável para quem não sabe a que porto se dirige.","Sêneca","a que porto"),
+ ("R23","Não é porque as coisas são difíceis que não ousamos. É porque não ousamos que elas são difíceis.","Sêneca","não ousamos"),
+ ("R24","A arte de viver se parece mais com a luta do que com a dança.","Marco Aurélio","a luta"),
+ ("R25","As consequências da raiva são muito mais graves do que as suas causas.","Marco Aurélio","mais graves"),
+ ("R26","Não são as coisas que perturbam os homens, mas os julgamentos que fazem sobre elas.","Epicteto","os julgamentos"),
+ ("R27","Nenhuma grande coisa é criada de repente.","Epicteto","de repente."),
+ ("R28","O homem superior exige de si mesmo. O homem pequeno exige dos outros.","Confúcio","exige de si mesmo."),
+ ("R29","O homem superior primeiro age, e depois fala de acordo com o que fez.","Confúcio","primeiro age"),
+ ("R30","Tornamo-nos justos praticando atos justos, e corajosos praticando atos de coragem.","Aristóteles","praticando"),
+ ("R31","Mais vale o bom nome do que muitas riquezas.","Rei Salomão","bom nome"),
+ ("R32","A resposta branda desvia o furor, mas a palavra dura suscita a ira.","Rei Salomão","resposta branda"),
+ ("R33","Mulher virtuosa, quem a achará? O seu valor muito excede o de rubis.","Rei Salomão","muito excede"),
+ ("R34","Como o ferro afia o ferro, assim o homem afia o seu amigo.","Rei Salomão","afia o seu amigo."),
+ ("R35","Você ama a vida? Então não desperdice o tempo, pois é dele que a vida é feita.","Benjamin Franklin","não desperdice o tempo"),
+ ("R36","Nunca ceda. Nunca, nunca, nunca.","Winston Churchill","Nunca ceda."),
+ ("R37","Uma jornada de mil léguas começa com um único passo.","Lao-Tsé","um único passo."),
+ ("R38","Não é pobre quem tem pouco, mas quem deseja mais.","Sêneca","deseja mais."),
 ]
 
 if __name__ == "__main__":

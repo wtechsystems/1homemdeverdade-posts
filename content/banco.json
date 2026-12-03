@@ -720,6 +720,125 @@
    "texto": "Nenhum homem é livre se não é senhor de si mesmo.",
    "autor": "Epicteto",
    "destaque": "senhor de si mesmo."
+  },
+  {
+   "id": "R22",
+   "pilar": "R",
+   "texto": "Nenhum vento é favorável para quem não sabe a que porto se dirige.",
+   "autor": "Sêneca",
+   "destaque": "a que porto"
+  },
+  {
+   "id": "R23",
+   "pilar": "R",
+   "texto": "Não é porque as coisas são difíceis que não ousamos. É porque não ousamos que elas são difíceis.",
+   "autor": "Sêneca",
+   "destaque": "não ousamos"
+  },
+  {
+   "id": "R24",
+   "pilar": "R",
+   "texto": "A arte de viver se parece mais com a luta do que com a dança.",
+   "autor": "Marco Aurélio",
+   "destaque": "a luta"
+  },
+  {
+   "id": "R25",
+   "pilar": "R",
+   "texto": "As consequências da raiva são muito mais graves do que as suas causas.",
+   "autor": "Marco Aurélio",
+   "destaque": "mais graves"
+  },
+  {
+   "id": "R26",
+   "pilar": "R",
+   "texto": "Não são as coisas que perturbam os homens, mas os julgamentos que fazem sobre elas.",
+   "autor": "Epicteto",
+   "destaque": "os julgamentos"
+  },
+  {
+   "id": "R27",
+   "pilar": "R",
+   "texto": "Nenhuma grande coisa é criada de repente.",
+   "autor": "Epicteto",
+   "destaque": "de repente."
+  },
+  {
+   "id": "R28",
+   "pilar": "R",
+   "texto": "O homem superior exige de si mesmo. O homem pequeno exige dos outros.",
+   "autor": "Confúcio",
+   "destaque": "exige de si mesmo."
+  },
+  {
+   "id": "R29",
+   "pilar": "R",
+   "texto": "O homem superior primeiro age, e depois fala de acordo com o que fez.",
+   "autor": "Confúcio",
+   "destaque": "primeiro age"
+  },
+  {
+   "id": "R30",
+   "pilar": "R",
+   "texto": "Tornamo-nos justos praticando atos justos, e corajosos praticando atos de coragem.",
+   "autor": "Aristóteles",
+   "destaque": "praticando"
+  },
+  {
+   "id": "R31",
+   "pilar": "R",
+   "texto": "Mais vale o bom nome do que muitas riquezas.",
+   "autor": "Rei Salomão",
+   "destaque": "bom nome"
+  },
+  {
+   "id": "R32",
+   "pilar": "R",
+   "texto": "A resposta branda desvia o furor, mas a palavra dura suscita a ira.",
+   "autor": "Rei Salomão",
+   "destaque": "resposta branda"
+  },
+  {
+   "id": "R33",
+   "pilar": "R",
+   "texto": "Mulher virtuosa, quem a achará? O seu valor muito excede o de rubis.",
+   "autor": "Rei Salomão",
+   "destaque": "muito excede"
+  },
+  {
+   "id": "R34",
+   "pilar": "R",
+   "texto": "Como o ferro afia o ferro, assim o homem afia o seu amigo.",
+   "autor": "Rei Salomão",
+   "destaque": "afia o seu amigo."
+  },
+  {
+   "id": "R35",
+   "pilar": "R",
+   "texto": "Você ama a vida? Então não desperdice o tempo, pois é dele que a vida é feita.",
+   "autor": "Benjamin Franklin",
+   "destaque": "não desperdice o tempo"
+  },
+  {
+   "id": "R36",
+   "pilar": "R",
+   "texto": "Nunca ceda. Nunca, nunca, nunca.",
+   "autor": "Winston Churchill",
+   "destaque": "Nunca ceda."
+  },
+  {
+   "id": "R37",
+   "pilar": "R",
+   "texto": "Uma jornada de mil léguas começa com um único passo.",
+   "autor": "Lao-Tsé",
+   "destaque": "um único passo."
+  },
+  {
+   "id": "R38",
+   "pilar": "R",
+   "texto": "Não é pobre quem tem pouco, mas quem deseja mais.",
+   "autor": "Sêneca",
+   "destaque": "deseja mais."
   }
  ],
  "carrosseis": [

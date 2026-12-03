@@ -1,7 +1,7 @@
 """Gera as artes e acrescenta à agenda uma semana (7 dias) a partir de --inicio AAAA-MM-DD.
 
 Grade diária (Brasília): 06h story frase | 09h feed frase | 12h story frase |
-15h REEL "Um homem citou" (15 s, capa reels/capa-reel.jpg) | 18h story promo | 21h carrossel.
+15h REEL "Um homem citou" (15 s, capa reels/capa-reel.jpg) | 18h story promo + REEL "Um homem citou" | 21h carrossel.
 
 Usa só itens do banco que ainda não aparecem na agenda. Se faltar conteúdo,
 sai com código 2 e a mensagem BANCO_BAIXO (escreva mais itens em content/banco.py,
@@ -107,8 +107,8 @@ def main():
     ka = [k for k in B["carrosseis"] if k["id"] not in usados]
     rl = [r for r in B.get("reels", []) if r["id"] not in usados]
     by = {p: [f for f in fr if f["pilar"] == p] for p in ORDEM}
-    if len(fr) < 21 or len(rl) < 7 or len(ka) < 7:
-        print(f"BANCO_BAIXO: frases livres={len(fr)} (precisa 21), reels={len(rl)} (precisa 7), carrosséis={len(ka)} (precisa 7)")
+    if len(fr) < 21 or len(rl) < 14 or len(ka) < 7:
+        print(f"BANCO_BAIXO: frases livres={len(fr)} (precisa 21), reels={len(rl)} (precisa 14), carrosséis={len(ka)} (precisa 7)")
         sys.exit(2)
     nprom = sum(1 for x in agenda if str(x["ref"]).startswith("PROMO"))
     cnt = {"i": len(agenda)}
@@ -145,24 +145,28 @@ def main():
             R.phrase_card(item["texto"], item["destaque"], os.path.join(ROOT, rel), fmt, seed)
         return rel
 
-    for d, data in enumerate(dias):
-        s1, f1, s2 = pick(), pick(), pick()
+    def reel(data, hora):
         rr = rl.pop(0)
-        add(data, "06:00", "story", [card(s1, "story")], None, s1["id"])
-        add(data, "09:00", "feed", [card(f1, "feed")], caption(f1["pilar"]), f1["id"])
-        add(data, "12:00", "story", [card(s2, "story")], None, s2["id"])
         os.makedirs(os.path.join(ROOT, "reels"), exist_ok=True)
         vrel = f"reels/{rr['id']}.mp4"
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "reel.py"), rr["texto"], rr["autor"], os.path.join(ROOT, vrel),
                         "--destaque", rr["destaque"], "--seed", str(int(rr["id"][1:]))], check=True)
         k = cnt["i"]; cnt["i"] += 1
         leg = "\n\n".join([REEL_HOOK[k % 4], REEL_BODY[(k // 2) % 4].format(autor=rr["autor"]), REEL_CTA[k % 4], PROTO, TAGS["R"]])
-        add(data, "15:00", "reel", [vrel, "reels/capa-reel.jpg"], leg, rr["id"])
+        add(data, hora, "reel", [vrel, "reels/capa-reel.jpg"], leg, rr["id"])
+
+    for d, data in enumerate(dias):
+        s1, f1, s2 = pick(), pick(), pick()
+        add(data, "06:00", "story", [card(s1, "story")], None, s1["id"])
+        add(data, "09:00", "feed", [card(f1, "feed")], caption(f1["pilar"]), f1["id"])
+        add(data, "12:00", "story", [card(s2, "story")], None, s2["id"])
+        reel(data, "15:00")
         pi = (nprom + d) % len(PROMOS)
         prel = f"stories/promo-{data}.jpg"
         seed += 1
         R.story_promo(*PROMOS[pi], os.path.join(ROOT, prel), seed)
         add(data, "18:00", "story", [prel], None, f"PROMO-{data}")
+        reel(data, "18:00")
         K = ka.pop(0)
         folder = f"carrossel/{K['id']}"
         os.makedirs(os.path.join(ROOT, folder), exist_ok=True)

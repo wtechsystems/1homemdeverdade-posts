@@ -20,11 +20,11 @@ Fuso: America/Sao_Paulo. Todas as horas da agenda estão em horário de Brasíli
 1. Descubra a última data da agenda (`agenda/agenda.json`). A próxima semana começa no dia seguinte.
    Só gere se faltarem 3 dias ou menos para a agenda acabar.
 2. Rode `python3 tools/gerar_proxima_semana.py --inicio AAAA-MM-DD`.
-3. Se sair `BANCO_BAIXO`, escreva conteúdo novo em `content/banco.py` (continuando a numeração dos ids), rode `python3 content/banco.py` e tente de novo. Para uma semana são necessários pelo menos 21 frases livres, 7 citações de Reel (lista REELS) e 7 carrosséis livres; escreva o suficiente para 2 semanas.
+3. Se sair `BANCO_BAIXO`, escreva conteúdo novo em `content/banco.py` (continuando a numeração dos ids), rode `python3 content/banco.py` e tente de novo. Para uma semana são necessários pelo menos 21 frases livres, 14 citações de Reel (lista REELS, 2 Reels por dia) e 7 carrosséis livres; escreva o suficiente para 2 semanas.
 4. Confira 3 ou 4 artes geradas abrindo as imagens. Depois faça commit e push de tudo (artes + agenda + banco).
 
 ## Grade diária
-06h story de frase · 09h feed frase · 12h story de frase · **15h Reel "Um homem citou"** · 18h story promo · 21h carrossel.
+06h story de frase · 09h feed frase · 12h story de frase · **15h Reel "Um homem citou"** · 18h story promo + **Reel "Um homem citou"** · 21h carrossel.
 
 ## Reels "Um homem citou" (padrão aprovado pelo usuário em 02/12/2026)
 - 15 s, 9:16, gerado por `tools/reel.py`: só o fundo com névoa até 0,3 s; a frase surge da névoa aos 0,3 s; o autor ("— AUTOR —", dourado) surge 1 s depois, junto com a marca d'água @1homemdeverdade_ logo abaixo; trilha original (piano/cordas, sem músicas de terceiros).
