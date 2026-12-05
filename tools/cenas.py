@@ -59,11 +59,15 @@ def capa(filme, ano, out, seed=7):
     img.save(out, "JPEG", quality=92)
 
 
+MAX_VH = 1400  # altura máxima da cena, para sobrar espaço ao cabeçalho e ao @
+
+
 def moldura(filme, ano, vw, vh, out_png):
     """Camada 1080x1920 com fundo, título no topo e @ embaixo; janela do vídeo transparente."""
     img = R.background(W, H, 7, cy=0.5).convert("RGBA")
     d = ImageDraw.Draw(img)
     top = (H - vh) // 2
+    left = (W - vw) // 2
     # cabeçalho
     spaced_text(d, "CENAS DE HONRA", R.IN_6(30), top - 150, R.GOLD, 8)
     spaced_text(d, f"{filme.upper()}  ·  {ano}", R.IN_6(26), top - 98, R.MUTED, 6)
@@ -77,22 +81,24 @@ def moldura(filme, ano, vw, vh, out_png):
     img = Image.alpha_composite(img, over)
     # janela transparente
     hole = Image.new("RGBA", (vw, vh), (0, 0, 0, 0))
-    img.paste(hole, (0, top))
+    img.paste(hole, (left, top))
     img.save(out_png)
-    return top
+    return left, top
 
 
 def reel(src, filme, ano, out):
-    vw, vh = W, None
     probe = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0",
                                      "-show_entries", "stream=width,height", "-of", "csv=p=0", src]).decode().strip()
     sw, sh = map(int, probe.split(",")[:2])
-    vh = int(round(W * sh / sw / 2) * 2)
+    vw, vh = W, int(round(W * sh / sw / 2) * 2)
+    if vh > MAX_VH:  # vídeo vertical: reduz para caber cabeçalho e @
+        vh = MAX_VH
+        vw = int(round(MAX_VH * sw / sh / 2) * 2)
     tmp = tempfile.mkdtemp()
     png = os.path.join(tmp, "moldura.png")
-    top = moldura(filme, ano, vw, vh, png)
-    fc = (f"color=black:s={W}x{H}:r=30[bg];[0:v]scale={W}:{vh}:flags=lanczos,setsar=1[v];"
-          f"[bg][v]overlay=0:{top}:shortest=1[b];[b][1:v]overlay=0:0,format=yuv420p[o]")
+    left, top = moldura(filme, ano, vw, vh, png)
+    fc = (f"color=black:s={W}x{H}:r=30[bg];[0:v]scale={vw}:{vh}:flags=lanczos,setsar=1[v];"
+          f"[bg][v]overlay={left}:{top}:shortest=1[b];[b][1:v]overlay=0:0,format=yuv420p[o]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-loop", "1", "-i", png,
                     "-filter_complex", fc, "-map", "[o]", "-map", "0:a?",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
