@@ -353,7 +353,9 @@
    "https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/stories/M08-story.jpg"
   ],
   "legenda": null,
-  "status": "pendente"
+  "status": "erro",
+  "erro": "Instagram: The requested resource does not exist (mídia 17909526255399105 não encontrada) - não repetido",
+  "registrado_em": "2026-12-05T08:58:02Z"
  },
  {
   "id": "2026-12-05_0900_feed",
