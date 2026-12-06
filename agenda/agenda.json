@@ -516,7 +516,9 @@
    "https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/stories/promo-04.jpg"
   ],
   "legenda": null,
-  "status": "pendente"
+  "status": "erro",
+  "erro": "Resposta ambígua do Windsor: 'The requested resource does not exist' (container 17909963646399105); não repetido",
+  "registrado_em": "2026-12-06T20:58:47Z"
  },
  {
   "id": "2026-12-06_1800_reel",
@@ -529,7 +531,9 @@
    "https://raw.githubusercontent.com/wtechsystems/1homemdeverdade-posts/main/reels/capa-reel.jpg"
   ],
   "legenda": "Um homem citou. 🏛️\n\nGuarda essa de Platão para o dia em que você pensar em desistir.\n\nComenta \"EU\" se essa frase é pra você.\n\n📘 Protocolo 1 Homem de Verdade: 30 dias de ações práticas para se tornar o homem que sua família precisa. Link na bio.\n\n#foryou #fy #homemdeverdade #frasesmotivacionais #reflexao",
-  "status": "pendente"
+  "status": "publicado",
+  "media_id": "18116585240220299",
+  "registrado_em": "2026-12-06T20:58:47Z"
  },
  {
   "id": "2026-12-06_2100_carrossel",
