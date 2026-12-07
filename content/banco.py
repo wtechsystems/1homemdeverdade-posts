@@ -4,7 +4,7 @@
 # HISTORICAS: (id, frase, autor) — só citações de autoria verificada, tradução livre
 # CARROSSEIS: (id, pilar, título, subtítulo, [5 itens curtos], legenda_opcional)
 # REELS: (id, citação de impacto, autor, expressão_destaque) — veja a lista REELS no fim do arquivo
-# Novos ids continuam a numeração (P18, L15, M17, C24, B11, H16, R22, K08...). Nunca reutilize um id.
+# Novos ids continuam a numeração (P27, L24, M26, C33, B17, H16, R55, K22...). Nunca reutilize um id.
 import json, os
 
 FRASES = [
@@ -26,6 +26,15 @@ FRASES = [
  ("P15","P","Peça desculpas ao seu filho quando errar. Você está ensinando que homem assume.","assume"),
  ("P16","P","Pai firme corrige o erro. Pai sábio nunca ataca o valor do filho.","valor"),
  ("P17","P","Você é o primeiro homem que seu filho admira. Faça valer.","admira"),
+ ("P18","P","Leia para o seu filho antes de dormir. É ali que ele aprende que é importante.","importante"),
+ ("P19","P","Abrace seu filho mesmo quando ele já se acha grande demais para isso.","Abrace"),
+ ("P20","P","Ensine seu filho a perder. Quem só sabe ganhar desaba na primeira derrota.","perder"),
+ ("P21","P","Pai que cumpre o horário combinado ensina mais sobre palavra do que qualquer sermão.","horário"),
+ ("P22","P","Diga ao seu filho que tem orgulho dele. Ele pode estar esperando ouvir isso há anos.","orgulho"),
+ ("P23","P","Corrija em particular. Elogie em público. Seu filho nunca vai esquecer.","particular"),
+ ("P24","P","Conte ao seu filho os erros que você cometeu. Isso também é proteção.","erros"),
+ ("P25","P","Pai presente conhece os medos do filho, não só as notas da escola.","medos"),
+ ("P26","P","Brincar no chão com seu filho não diminui você. Faz de você um gigante pra ele.","gigante"),
  # LIDERANÇA (L)
  ("L01","L","Liderar a casa não é mandar. É ser o primeiro a servir e o último a reclamar.","servir"),
  ("L02","L","Um homem de verdade protege a família até de si mesmo.","protege"),
@@ -41,6 +50,15 @@ FRASES = [
  ("L12","L","Proteger a casa começa por proteger a paz dentro dela.","paz"),
  ("L13","L","Não espere ser cobrado. Homem de verdade vê o que precisa ser feito e faz.","faz"),
  ("L14","L","Insegurança com voz grossa não é liderança.","liderança"),
+ ("L15","L","Quem lidera a casa chega primeiro na hora do problema e por último na hora do mérito.","primeiro"),
+ ("L16","L","Família sem planos vive apagando incêndios. Sente com ela e defina o rumo.","rumo"),
+ ("L17","L","Cuide das finanças da casa como quem cuida da paz de quem dorme nela.","finanças"),
+ ("L18","L","Liderar é dizer \"deixa comigo\" e cumprir.","cumprir"),
+ ("L19","L","Reúna a família à mesa. Lar onde ninguém conversa vira só endereço.","mesa"),
+ ("L20","L","Pedir a opinião da esposa antes de decidir não tira sua autoridade. Constrói parceria.","parceria"),
+ ("L21","L","Sua calma é o termômetro da casa. Quando você se agita, todos sentem.","calma"),
+ ("L22","L","Homem que dá direção não precisa levantar a voz. Basta ser coerente.","coerente"),
+ ("L23","L","Problema em casa não se resolve com silêncio. Homem de verdade puxa a conversa.","puxa"),
  # MULHER (M)
  ("M01","M","Mulher bem tratada não precisa pedir respeito. Ela simplesmente recebe.","respeito"),
  ("M02","M","Homem forte levanta a voz pela esposa, nunca contra ela.","pela"),
@@ -58,6 +76,15 @@ FRASES = [
  ("M14","M","Ela não quer um homem perfeito. Quer um homem presente.","presente"),
  ("M15","M","A última conversa do dia deveria ser com ela, não com a tela.","ela"),
  ("M16","M","Volte a namorar a sua esposa. Ela ainda é a mulher que você escolheu.","namorar"),
+ ("M17","M","Diga obrigado pela comida, pelo cuidado, pelo dia. Gratidão mantém o amor vivo.","Gratidão"),
+ ("M18","M","Respeite sua esposa também quando ela não está por perto.","Respeite"),
+ ("M19","M","Lembre das datas que importam para ela. Detalhe também é amor.","Detalhe"),
+ ("M20","M","Fidelidade começa no olhar, muito antes de qualquer toque.","olhar"),
+ ("M21","M","Briguem contra o problema, nunca um contra o outro.","problema"),
+ ("M22","M","Pergunte como ela está, e espere a resposta inteira.","inteira"),
+ ("M23","M","Ela também chega cansada. Divida o peso antes que ela precise pedir.","Divida"),
+ ("M24","M","Honre sua esposa diante da sua família e diante da família dela.","Honre"),
+ ("M25","M","Casamento forte não é ausência de crise. São dois que não desistem um do outro.","desistem"),
  # CARÁTER (C)
  ("C01","C","Palavra de homem não precisa de contrato.","contrato"),
  ("C02","C","Disciplina é fazer o certo quando ninguém está olhando.","ninguém"),
@@ -82,6 +109,15 @@ FRASES = [
  ("C21","C","Nada que vale a pena dizer precisa ser dito no calor da raiva.","raiva"),
  ("C22","C","Trabalhe para viver. Não viva só para trabalhar.","viver"),
  ("C23","C","Construa algo que dure mais do que você.","dure"),
+ ("C24","C","Pague o que deve antes de comprar o que quer.","deve"),
+ ("C25","C","Seja o mesmo homem no trabalho, em casa e na internet.","mesmo"),
+ ("C26","C","Reclamar não resolve nada. Assuma o que é seu e comece.","comece"),
+ ("C27","C","Sua palavra vale exatamente o quanto você cumpre quando ela custa caro.","caro"),
+ ("C28","C","Humildade é ouvir uma crítica até o fim antes de se defender.","Humildade"),
+ ("C29","C","Desligue a tela uma hora antes de dormir. Seu descanso também é responsabilidade.","descanso"),
+ ("C30","C","Homem paciente não é fraco. É forte o bastante para esperar.","paciente"),
+ ("C31","C","Não negocie com a preguiça. Ela sempre ganha a conversa.","preguiça"),
+ ("C32","C","Agradeça a quem te ajudou a chegar onde está. Nenhum homem vence sozinho.","sozinho"),
  # PERTENCIMENTO (B)
  ("B01","B","Se você é o primeiro a acordar e o último a dormir, esse post é pra você.","você"),
  ("B02","B","Homem que trabalha calado e sustenta a casa sem reclamar: eu te vejo.","vejo"),
@@ -93,6 +129,12 @@ FRASES = [
  ("B08","B","Você não é o homem que seu pai foi. É o homem que decidiu ser.","decidiu"),
  ("B09","B","Marca aqui um homem que cumpre o que promete.","cumpre"),
  ("B10","B","Tem homem que não fala de amor. Mostra todo dia, às cinco da manhã.","Mostra"),
+ ("B11","B","Para o homem que trabalhou o dia todo e ainda ajudou na lição de casa: respeito.","respeito"),
+ ("B12","B","Se você trocou a noitada pela família e não se arrepende, esse post é pra você.","família"),
+ ("B13","B","Para o pai que sai de madrugada pra buscar o filho, sem reclamar.","buscar"),
+ ("B14","B","Comenta \"firme\" se você está lutando pela sua família, mesmo em silêncio.","firme"),
+ ("B15","B","Marca um homem que é pai até de quem não carrega o seu sobrenome.","sobrenome"),
+ ("B16","B","Para o homem que pediu ajuda quando precisou: isso também é coragem.","coragem"),
 ]
 
 HISTORICAS = [
@@ -156,6 +198,97 @@ CARROSSEIS = [
    "Trabalha com dedicação, e tem hora para parar.",
    "Dá 15 minutos de atenção inteira para cada filho.",
    "Termina o dia conversando com ela, não com a tela."]),
+ ("K08","P","5 perguntas para fazer ao seu filho hoje", "e escutar a resposta inteira", [
+   "\"Qual foi a melhor parte do seu dia?\" Começa leve e abre a porta para o resto.",
+   "\"Teve alguma coisa que te deixou chateado?\" Pergunte sem pressa e sem julgar.",
+   "\"Quem é seu melhor amigo agora?\" Saber o nome mostra que você está presente.",
+   "\"Tem algo que você queria fazer comigo?\" Depois, marque um dia e cumpra.",
+   "\"Você sabe que eu tenho orgulho de você?\" Ele pode achar estranho, mas vai guardar."],
+   "A conversa que você não puxa hoje vira o silêncio de amanhã. 🤝"),
+ ("K09","M","5 frases que fortalecem um casamento", "ditas na hora certa", [
+   "\"Obrigado pelo que você fez hoje.\" Gratidão é reparar no que ela faz.",
+   "\"Eu errei, me desculpa.\" Sem nenhum \"mas\" depois.",
+   "\"Pode deixar que eu resolvo.\" E resolver de verdade.",
+   "\"Como você está, de verdade?\" E largar o celular para ouvir.",
+   "\"Eu escolheria você de novo.\" Fidelidade também se diz em voz alta."],
+   "Palavra certa na hora certa vale mais que presente caro. 🤝"),
+ ("K10","C","Como cumprir o que você promete a si mesmo", "5 passos práticos", [
+   "Comece pequeno: 10 flexões, 10 páginas, 10 minutos. Pequeno e diário vence grande e raro.",
+   "Decida a hora antes. Disciplina é não negociar no momento.",
+   "Prepare tudo na noite anterior: roupa separada, celular longe da cama.",
+   "Marque cada dia cumprido. Ver a sequência dá força para não quebrar.",
+   "Falhou um dia? Volte no seguinte. Nunca falhe dois seguidos."]),
+ ("K11","L","5 responsabilidades que o líder da casa não terceiriza", "servir, assumir, dar direção", [
+   "Puxar a conversa difícil. Problema ignorado só cresce.",
+   "Planejar as finanças junto com ela. Dívida escondida destrói a paz da casa.",
+   "Dar o exemplo nos valores e no trabalho. Filho segue o que vê.",
+   "Proteger o tempo da família. Agenda cheia não pode engolir o jantar.",
+   "Pedir perdão primeiro. Quem lidera dá o primeiro passo na reconciliação."]),
+ ("K12","P","5 tradições simples que seu filho vai lembrar", "e que custam quase nada", [
+   "Café da manhã de sábado feito por você, com ele ajudando.",
+   "Uma história antes de dormir, mesmo que inventada na hora.",
+   "Uma caminhada só vocês dois, sem celular, uma vez por semana.",
+   "Ensinar algo que você sabe fazer: trocar um pneu, cozinhar, consertar.",
+   "Um bilhete na mochila em dia de prova. Ele vai guardar."],
+   "Seu filho não vai lembrar do presente caro. Vai lembrar do sábado com você. 🤝"),
+ ("K13","C","5 hábitos que fazem um homem ser respeitado", "sem precisar exigir", [
+   "Cumpre horário. Quem chega na hora respeita o tempo dos outros.",
+   "Fala pouco e faz muito. A ação chega antes das palavras.",
+   "Escuta antes de responder. Quem ouve de verdade raramente erra a resposta.",
+   "Trata o garçom do mesmo jeito que trata o chefe.",
+   "Admite o erro sem rodeio e corrige."]),
+ ("K14","M","Sinais de que sua esposa está se sentindo sozinha", "mesmo com você ao lado", [
+   "Vocês só conversam sobre contas e tarefas.",
+   "Faz tempo que você não pergunta sobre os sonhos dela.",
+   "Ela resolve tudo da casa e você nem percebe.",
+   "Você tem mais paciência com estranhos do que com ela.",
+   "O último elogio sincero foi há tanto tempo que você nem lembra."],
+   "Nenhum casamento esfria de uma vez. Perceber cedo é o primeiro passo. 🤝"),
+ ("K15","L","Como atravessar um aperto financeiro", "sem afundar a família junto", [
+   "Conte a verdade para a esposa. Dívida escondida quebra a confiança.",
+   "Anote todos os gastos do mês. Não se controla o que não se mede.",
+   "Corte o supérfluo primeiro, nunca o essencial dos filhos.",
+   "Busque renda extra antes de buscar culpados.",
+   "Mantenha a calma em casa. A família lê o seu rosto antes dos números."],
+   "Crise passa. O jeito como você conduz fica na memória da família. 🤝"),
+ ("K16","B","Para o homem que não teve pai presente", "5 coisas para lembrar", [
+   "A ausência dele não define o pai que você vai ser.",
+   "Você pode aprender com outros homens: mentores, livros, amigos de caráter.",
+   "Perdoar não é aprovar. É soltar um peso que não é seu.",
+   "Cada dia presente com seu filho quebra um pouco do ciclo.",
+   "Você não está atrasado. Está construindo do zero, e isso tem valor."],
+   "Se você está quebrando um ciclo, você não está sozinho. 🤝"),
+ ("K17","L","5 atitudes de um homem que protege a paz da casa", "proteger não é só força", [
+   "Não traz o estresse do trabalho para a mesa do jantar.",
+   "Resolve a discussão no mesmo dia. Não dorme com raiva.",
+   "Escolhe com cuidado o que entra em casa: conteúdo, amizades, vícios.",
+   "Defende a esposa diante dos parentes quando é preciso.",
+   "Mantém a rotina das crianças mesmo quando está cansado."]),
+ ("K18","C","5 vícios silenciosos que roubam um homem", "e como cortar cada um", [
+   "Celular na mão o tempo todo. Defina horários sem tela, principalmente em casa.",
+   "Reclamar de tudo. Troque cada reclamação por uma ação.",
+   "Adiar o que importa. Faça a tarefa mais difícil primeiro.",
+   "Comer e dormir mal. Seu corpo é a ferramenta que sustenta sua família.",
+   "Andar com quem te puxa para baixo. Você fica parecido com quem anda."]),
+ ("K19","P","Como corrigir um filho sem humilhar", "firmeza com respeito", [
+   "Respire antes. Correção feita com raiva vira castigo, não ensino.",
+   "Fale do comportamento, nunca do valor dele: \"isso foi errado\", não \"você é um problema\".",
+   "Corrija em particular, nunca na frente dos amigos.",
+   "Explique o porquê e a consequência. Regra sem motivo não forma caráter.",
+   "Termine com um abraço. Ele precisa saber que o amor não está em jogo."]),
+ ("K20","M","5 maneiras de mostrar respeito à sua esposa", "no dia a dia, sem discurso", [
+   "Consulte ela antes das decisões grandes. Casamento é parceria.",
+   "Nunca a corrija com deboche na frente dos outros.",
+   "Valorize o trabalho dela, dentro ou fora de casa.",
+   "Cumpra o que combinou, até nas pequenas coisas.",
+   "Proteja a intimidade do casal: problema de vocês não vira assunto de roda."]),
+ ("K21","B","Você é esse homem?", "5 sinais de que está no caminho certo", [
+   "Você pensa na família antes de gastar com você.",
+   "Você pede desculpas, mesmo quando é difícil.",
+   "Você chega cansado e ainda encontra tempo para os seus.",
+   "Você mudou hábitos que viu errados a vida inteira.",
+   "Você quer ser melhor. Por isso chegou até aqui."],
+   "Se você se viu em pelo menos 3, esse post é pra você. 🤝"),
 ]
 
 # REELS: citações de impacto para os Reels "Um homem citou" — (id, frase, autor, expressão_destaque)
@@ -199,6 +332,22 @@ REELS = [
  ("R36","Nunca ceda. Nunca, nunca, nunca.","Winston Churchill","Nunca ceda."),
  ("R37","Uma jornada de mil léguas começa com um único passo.","Lao-Tsé","um único passo."),
  ("R38","Não é pobre quem tem pouco, mas quem deseja mais.","Sêneca","deseja mais."),
+ ("R39","A alma se tinge da cor dos seus pensamentos.","Marco Aurélio","cor dos seus pensamentos."),
+ ("R40","O justo anda na sua integridade; felizes serão os seus filhos depois dele.","Rei Salomão","felizes serão os seus filhos"),
+ ("R41","Quem anda com os sábios será sábio, mas o companheiro dos tolos sofrerá.","Rei Salomão","anda com os sábios"),
+ ("R42","Toda crueldade nasce da fraqueza.","Sêneca","da fraqueza."),
+ ("R43","É impossível um homem aprender aquilo que ele acha que já sabe.","Epicteto","acha que já sabe."),
+ ("R44","Seja como o rochedo contra o qual as ondas quebram sem parar: ele permanece firme.","Marco Aurélio","permanece firme."),
+ ("R45","Faça cada ato da sua vida como se fosse o último.","Marco Aurélio","como se fosse o último."),
+ ("R46","Enquanto ensinamos, aprendemos.","Sêneca","aprendemos."),
+ ("R47","A vida é longa, se você souber usá-la.","Sêneca","souber usá-la."),
+ ("R48","Errar e não corrigir: isso, sim, é errar.","Confúcio","não corrigir"),
+ ("R49","Uma andorinha só não faz verão, nem um único dia; assim também um só dia não faz um homem feliz.","Aristóteles","não faz verão"),
+ ("R50","Sem malícia contra ninguém, com caridade para com todos, com firmeza no que é certo.","Abraham Lincoln","firmeza no que é certo."),
+ ("R51","Deitar cedo e cedo erguer dá ao homem saúde, riqueza e sabedoria.","Benjamin Franklin","cedo erguer"),
+ ("R52","Cuidado com os pequenos gastos: um pequeno vazamento afunda um grande navio.","Benjamin Franklin","afunda um grande navio."),
+ ("R53","Levantam-se seus filhos e a chamam bem-aventurada; seu marido também a louva.","Rei Salomão","seu marido também a louva."),
+ ("R54","Sete vezes cai o justo, e se levanta.","Rei Salomão","e se levanta."),
 ]
 
 if __name__ == "__main__":

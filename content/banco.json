@@ -103,6 +103,60 @@
    "destaque": "admira"
   },
   {
+   "id": "P18",
+   "pilar": "P",
+   "texto": "Leia para o seu filho antes de dormir. É ali que ele aprende que é importante.",
+   "destaque": "importante"
+  },
+  {
+   "id": "P19",
+   "pilar": "P",
+   "texto": "Abrace seu filho mesmo quando ele já se acha grande demais para isso.",
+   "destaque": "Abrace"
+  },
+  {
+   "id": "P20",
+   "pilar": "P",
+   "texto": "Ensine seu filho a perder. Quem só sabe ganhar desaba na primeira derrota.",
+   "destaque": "perder"
+  },
+  {
+   "id": "P21",
+   "pilar": "P",
+   "texto": "Pai que cumpre o horário combinado ensina mais sobre palavra do que qualquer sermão.",
+   "destaque": "horário"
+  },
+  {
+   "id": "P22",
+   "pilar": "P",
+   "texto": "Diga ao seu filho que tem orgulho dele. Ele pode estar esperando ouvir isso há anos.",
+   "destaque": "orgulho"
+  },
+  {
+   "id": "P23",
+   "pilar": "P",
+   "texto": "Corrija em particular. Elogie em público. Seu filho nunca vai esquecer.",
+   "destaque": "particular"
+  },
+  {
+   "id": "P24",
+   "pilar": "P",
+   "texto": "Conte ao seu filho os erros que você cometeu. Isso também é proteção.",
+   "destaque": "erros"
+  },
+  {
+   "id": "P25",
+   "pilar": "P",
+   "texto": "Pai presente conhece os medos do filho, não só as notas da escola.",
+   "destaque": "medos"
+  },
+  {
+   "id": "P26",
+   "pilar": "P",
+   "texto": "Brincar no chão com seu filho não diminui você. Faz de você um gigante pra ele.",
+   "destaque": "gigante"
+  },
+  {
    "id": "L01",
    "pilar": "L",
    "texto": "Liderar a casa não é mandar. É ser o primeiro a servir e o último a reclamar.",
@@ -185,6 +239,60 @@
    "pilar": "L",
    "texto": "Insegurança com voz grossa não é liderança.",
    "destaque": "liderança"
+  },
+  {
+   "id": "L15",
+   "pilar": "L",
+   "texto": "Quem lidera a casa chega primeiro na hora do problema e por último na hora do mérito.",
+   "destaque": "primeiro"
+  },
+  {
+   "id": "L16",
+   "pilar": "L",
+   "texto": "Família sem planos vive apagando incêndios. Sente com ela e defina o rumo.",
+   "destaque": "rumo"
+  },
+  {
+   "id": "L17",
+   "pilar": "L",
+   "texto": "Cuide das finanças da casa como quem cuida da paz de quem dorme nela.",
+   "destaque": "finanças"
+  },
+  {
+   "id": "L18",
+   "pilar": "L",
+   "texto": "Liderar é dizer \"deixa comigo\" e cumprir.",
+   "destaque": "cumprir"
+  },
+  {
+   "id": "L19",
+   "pilar": "L",
+   "texto": "Reúna a família à mesa. Lar onde ninguém conversa vira só endereço.",
+   "destaque": "mesa"
+  },
+  {
+   "id": "L20",
+   "pilar": "L",
+   "texto": "Pedir a opinião da esposa antes de decidir não tira sua autoridade. Constrói parceria.",
+   "destaque": "parceria"
+  },
+  {
+   "id": "L21",
+   "pilar": "L",
+   "texto": "Sua calma é o termômetro da casa. Quando você se agita, todos sentem.",
+   "destaque": "calma"
+  },
+  {
+   "id": "L22",
+   "pilar": "L",
+   "texto": "Homem que dá direção não precisa levantar a voz. Basta ser coerente.",
+   "destaque": "coerente"
+  },
+  {
+   "id": "L23",
+   "pilar": "L",
+   "texto": "Problema em casa não se resolve com silêncio. Homem de verdade puxa a conversa.",
+   "destaque": "puxa"
   },
   {
    "id": "M01",
@@ -281,6 +389,60 @@
    "pilar": "M",
    "texto": "Volte a namorar a sua esposa. Ela ainda é a mulher que você escolheu.",
    "destaque": "namorar"
+  },
+  {
+   "id": "M17",
+   "pilar": "M",
+   "texto": "Diga obrigado pela comida, pelo cuidado, pelo dia. Gratidão mantém o amor vivo.",
+   "destaque": "Gratidão"
+  },
+  {
+   "id": "M18",
+   "pilar": "M",
+   "texto": "Respeite sua esposa também quando ela não está por perto.",
+   "destaque": "Respeite"
+  },
+  {
+   "id": "M19",
+   "pilar": "M",
+   "texto": "Lembre das datas que importam para ela. Detalhe também é amor.",
+   "destaque": "Detalhe"
+  },
+  {
+   "id": "M20",
+   "pilar": "M",
+   "texto": "Fidelidade começa no olhar, muito antes de qualquer toque.",
+   "destaque": "olhar"
+  },
+  {
+   "id": "M21",
+   "pilar": "M",
+   "texto": "Briguem contra o problema, nunca um contra o outro.",
+   "destaque": "problema"
+  },
+  {
+   "id": "M22",
+   "pilar": "M",
+   "texto": "Pergunte como ela está, e espere a resposta inteira.",
+   "destaque": "inteira"
+  },
+  {
+   "id": "M23",
+   "pilar": "M",
+   "texto": "Ela também chega cansada. Divida o peso antes que ela precise pedir.",
+   "destaque": "Divida"
+  },
+  {
+   "id": "M24",
+   "pilar": "M",
+   "texto": "Honre sua esposa diante da sua família e diante da família dela.",
+   "destaque": "Honre"
+  },
+  {
+   "id": "M25",
+   "pilar": "M",
+   "texto": "Casamento forte não é ausência de crise. São dois que não desistem um do outro.",
+   "destaque": "desistem"
   },
   {
    "id": "C01",
@@ -421,6 +583,60 @@
    "destaque": "dure"
   },
   {
+   "id": "C24",
+   "pilar": "C",
+   "texto": "Pague o que deve antes de comprar o que quer.",
+   "destaque": "deve"
+  },
+  {
+   "id": "C25",
+   "pilar": "C",
+   "texto": "Seja o mesmo homem no trabalho, em casa e na internet.",
+   "destaque": "mesmo"
+  },
+  {
+   "id": "C26",
+   "pilar": "C",
+   "texto": "Reclamar não resolve nada. Assuma o que é seu e comece.",
+   "destaque": "comece"
+  },
+  {
+   "id": "C27",
+   "pilar": "C",
+   "texto": "Sua palavra vale exatamente o quanto você cumpre quando ela custa caro.",
+   "destaque": "caro"
+  },
+  {
+   "id": "C28",
+   "pilar": "C",
+   "texto": "Humildade é ouvir uma crítica até o fim antes de se defender.",
+   "destaque": "Humildade"
+  },
+  {
+   "id": "C29",
+   "pilar": "C",
+   "texto": "Desligue a tela uma hora antes de dormir. Seu descanso também é responsabilidade.",
+   "destaque": "descanso"
+  },
+  {
+   "id": "C30",
+   "pilar": "C",
+   "texto": "Homem paciente não é fraco. É forte o bastante para esperar.",
+   "destaque": "paciente"
+  },
+  {
+   "id": "C31",
+   "pilar": "C",
+   "texto": "Não negocie com a preguiça. Ela sempre ganha a conversa.",
+   "destaque": "preguiça"
+  },
+  {
+   "id": "C32",
+   "pilar": "C",
+   "texto": "Agradeça a quem te ajudou a chegar onde está. Nenhum homem vence sozinho.",
+   "destaque": "sozinho"
+  },
+  {
    "id": "B01",
    "pilar": "B",
    "texto": "Se você é o primeiro a acordar e o último a dormir, esse post é pra você.",
@@ -479,6 +695,42 @@
    "pilar": "B",
    "texto": "Tem homem que não fala de amor. Mostra todo dia, às cinco da manhã.",
    "destaque": "Mostra"
+  },
+  {
+   "id": "B11",
+   "pilar": "B",
+   "texto": "Para o homem que trabalhou o dia todo e ainda ajudou na lição de casa: respeito.",
+   "destaque": "respeito"
+  },
+  {
+   "id": "B12",
+   "pilar": "B",
+   "texto": "Se você trocou a noitada pela família e não se arrepende, esse post é pra você.",
+   "destaque": "família"
+  },
+  {
+   "id": "B13",
+   "pilar": "B",
+   "texto": "Para o pai que sai de madrugada pra buscar o filho, sem reclamar.",
+   "destaque": "buscar"
+  },
+  {
+   "id": "B14",
+   "pilar": "B",
+   "texto": "Comenta \"firme\" se você está lutando pela sua família, mesmo em silêncio.",
+   "destaque": "firme"
+  },
+  {
+   "id": "B15",
+   "pilar": "B",
+   "texto": "Marca um homem que é pai até de quem não carrega o seu sobrenome.",
+   "destaque": "sobrenome"
+  },
+  {
+   "id": "B16",
+   "pilar": "B",
+   "texto": "Para o homem que pediu ajuda quando precisou: isso também é coragem.",
+   "destaque": "coragem"
   }
  ],
  "historicas": [
@@ -839,6 +1091,118 @@
    "texto": "Não é pobre quem tem pouco, mas quem deseja mais.",
    "autor": "Sêneca",
    "destaque": "deseja mais."
+  },
+  {
+   "id": "R39",
+   "pilar": "R",
+   "texto": "A alma se tinge da cor dos seus pensamentos.",
+   "autor": "Marco Aurélio",
+   "destaque": "cor dos seus pensamentos."
+  },
+  {
+   "id": "R40",
+   "pilar": "R",
+   "texto": "O justo anda na sua integridade; felizes serão os seus filhos depois dele.",
+   "autor": "Rei Salomão",
+   "destaque": "felizes serão os seus filhos"
+  },
+  {
+   "id": "R41",
+   "pilar": "R",
+   "texto": "Quem anda com os sábios será sábio, mas o companheiro dos tolos sofrerá.",
+   "autor": "Rei Salomão",
+   "destaque": "anda com os sábios"
+  },
+  {
+   "id": "R42",
+   "pilar": "R",
+   "texto": "Toda crueldade nasce da fraqueza.",
+   "autor": "Sêneca",
+   "destaque": "da fraqueza."
+  },
+  {
+   "id": "R43",
+   "pilar": "R",
+   "texto": "É impossível um homem aprender aquilo que ele acha que já sabe.",
+   "autor": "Epicteto",
+   "destaque": "acha que já sabe."
+  },
+  {
+   "id": "R44",
+   "pilar": "R",
+   "texto": "Seja como o rochedo contra o qual as ondas quebram sem parar: ele permanece firme.",
+   "autor": "Marco Aurélio",
+   "destaque": "permanece firme."
+  },
+  {
+   "id": "R45",
+   "pilar": "R",
+   "texto": "Faça cada ato da sua vida como se fosse o último.",
+   "autor": "Marco Aurélio",
+   "destaque": "como se fosse o último."
+  },
+  {
+   "id": "R46",
+   "pilar": "R",
+   "texto": "Enquanto ensinamos, aprendemos.",
+   "autor": "Sêneca",
+   "destaque": "aprendemos."
+  },
+  {
+   "id": "R47",
+   "pilar": "R",
+   "texto": "A vida é longa, se você souber usá-la.",
+   "autor": "Sêneca",
+   "destaque": "souber usá-la."
+  },
+  {
+   "id": "R48",
+   "pilar": "R",
+   "texto": "Errar e não corrigir: isso, sim, é errar.",
+   "autor": "Confúcio",
+   "destaque": "não corrigir"
+  },
+  {
+   "id": "R49",
+   "pilar": "R",
+   "texto": "Uma andorinha só não faz verão, nem um único dia; assim também um só dia não faz um homem feliz.",
+   "autor": "Aristóteles",
+   "destaque": "não faz verão"
+  },
+  {
+   "id": "R50",
+   "pilar": "R",
+   "texto": "Sem malícia contra ninguém, com caridade para com todos, com firmeza no que é certo.",
+   "autor": "Abraham Lincoln",
+   "destaque": "firmeza no que é certo."
+  },
+  {
+   "id": "R51",
+   "pilar": "R",
+   "texto": "Deitar cedo e cedo erguer dá ao homem saúde, riqueza e sabedoria.",
+   "autor": "Benjamin Franklin",
+   "destaque": "cedo erguer"
+  },
+  {
+   "id": "R52",
+   "pilar": "R",
+   "texto": "Cuidado com os pequenos gastos: um pequeno vazamento afunda um grande navio.",
+   "autor": "Benjamin Franklin",
+   "destaque": "afunda um grande navio."
+  },
+  {
+   "id": "R53",
+   "pilar": "R",
+   "texto": "Levantam-se seus filhos e a chamam bem-aventurada; seu marido também a louva.",
+   "autor": "Rei Salomão",
+   "destaque": "seu marido também a louva."
+  },
+  {
+   "id": "R54",
+   "pilar": "R",
+   "texto": "Sete vezes cai o justo, e se levanta.",
+   "autor": "Rei Salomão",
+   "destaque": "e se levanta."
   }
  ],
  "carrosseis": [
@@ -939,6 +1303,202 @@
     "Termina o dia conversando com ela, não com a tela."
    ],
    "legenda": null
+  },
+  {
+   "id": "K08",
+   "pilar": "P",
+   "titulo": "5 perguntas para fazer ao seu filho hoje",
+   "subtitulo": "e escutar a resposta inteira",
+   "itens": [
+    "\"Qual foi a melhor parte do seu dia?\" Começa leve e abre a porta para o resto.",
+    "\"Teve alguma coisa que te deixou chateado?\" Pergunte sem pressa e sem julgar.",
+    "\"Quem é seu melhor amigo agora?\" Saber o nome mostra que você está presente.",
+    "\"Tem algo que você queria fazer comigo?\" Depois, marque um dia e cumpra.",
+    "\"Você sabe que eu tenho orgulho de você?\" Ele pode achar estranho, mas vai guardar."
+   ],
+   "legenda": "A conversa que você não puxa hoje vira o silêncio de amanhã. 🤝"
+  },
+  {
+   "id": "K09",
+   "pilar": "M",
+   "titulo": "5 frases que fortalecem um casamento",
+   "subtitulo": "ditas na hora certa",
+   "itens": [
+    "\"Obrigado pelo que você fez hoje.\" Gratidão é reparar no que ela faz.",
+    "\"Eu errei, me desculpa.\" Sem nenhum \"mas\" depois.",
+    "\"Pode deixar que eu resolvo.\" E resolver de verdade.",
+    "\"Como você está, de verdade?\" E largar o celular para ouvir.",
+    "\"Eu escolheria você de novo.\" Fidelidade também se diz em voz alta."
+   ],
+   "legenda": "Palavra certa na hora certa vale mais que presente caro. 🤝"
+  },
+  {
+   "id": "K10",
+   "pilar": "C",
+   "titulo": "Como cumprir o que você promete a si mesmo",
+   "subtitulo": "5 passos práticos",
+   "itens": [
+    "Comece pequeno: 10 flexões, 10 páginas, 10 minutos. Pequeno e diário vence grande e raro.",
+    "Decida a hora antes. Disciplina é não negociar no momento.",
+    "Prepare tudo na noite anterior: roupa separada, celular longe da cama.",
+    "Marque cada dia cumprido. Ver a sequência dá força para não quebrar.",
+    "Falhou um dia? Volte no seguinte. Nunca falhe dois seguidos."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K11",
+   "pilar": "L",
+   "titulo": "5 responsabilidades que o líder da casa não terceiriza",
+   "subtitulo": "servir, assumir, dar direção",
+   "itens": [
+    "Puxar a conversa difícil. Problema ignorado só cresce.",
+    "Planejar as finanças junto com ela. Dívida escondida destrói a paz da casa.",
+    "Dar o exemplo nos valores e no trabalho. Filho segue o que vê.",
+    "Proteger o tempo da família. Agenda cheia não pode engolir o jantar.",
+    "Pedir perdão primeiro. Quem lidera dá o primeiro passo na reconciliação."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K12",
+   "pilar": "P",
+   "titulo": "5 tradições simples que seu filho vai lembrar",
+   "subtitulo": "e que custam quase nada",
+   "itens": [
+    "Café da manhã de sábado feito por você, com ele ajudando.",
+    "Uma história antes de dormir, mesmo que inventada na hora.",
+    "Uma caminhada só vocês dois, sem celular, uma vez por semana.",
+    "Ensinar algo que você sabe fazer: trocar um pneu, cozinhar, consertar.",
+    "Um bilhete na mochila em dia de prova. Ele vai guardar."
+   ],
+   "legenda": "Seu filho não vai lembrar do presente caro. Vai lembrar do sábado com você. 🤝"
+  },
+  {
+   "id": "K13",
+   "pilar": "C",
+   "titulo": "5 hábitos que fazem um homem ser respeitado",
+   "subtitulo": "sem precisar exigir",
+   "itens": [
+    "Cumpre horário. Quem chega na hora respeita o tempo dos outros.",
+    "Fala pouco e faz muito. A ação chega antes das palavras.",
+    "Escuta antes de responder. Quem ouve de verdade raramente erra a resposta.",
+    "Trata o garçom do mesmo jeito que trata o chefe.",
+    "Admite o erro sem rodeio e corrige."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K14",
+   "pilar": "M",
+   "titulo": "Sinais de que sua esposa está se sentindo sozinha",
+   "subtitulo": "mesmo com você ao lado",
+   "itens": [
+    "Vocês só conversam sobre contas e tarefas.",
+    "Faz tempo que você não pergunta sobre os sonhos dela.",
+    "Ela resolve tudo da casa e você nem percebe.",
+    "Você tem mais paciência com estranhos do que com ela.",
+    "O último elogio sincero foi há tanto tempo que você nem lembra."
+   ],
+   "legenda": "Nenhum casamento esfria de uma vez. Perceber cedo é o primeiro passo. 🤝"
+  },
+  {
+   "id": "K15",
+   "pilar": "L",
+   "titulo": "Como atravessar um aperto financeiro",
+   "subtitulo": "sem afundar a família junto",
+   "itens": [
+    "Conte a verdade para a esposa. Dívida escondida quebra a confiança.",
+    "Anote todos os gastos do mês. Não se controla o que não se mede.",
+    "Corte o supérfluo primeiro, nunca o essencial dos filhos.",
+    "Busque renda extra antes de buscar culpados.",
+    "Mantenha a calma em casa. A família lê o seu rosto antes dos números."
+   ],
+   "legenda": "Crise passa. O jeito como você conduz fica na memória da família. 🤝"
+  },
+  {
+   "id": "K16",
+   "pilar": "B",
+   "titulo": "Para o homem que não teve pai presente",
+   "subtitulo": "5 coisas para lembrar",
+   "itens": [
+    "A ausência dele não define o pai que você vai ser.",
+    "Você pode aprender com outros homens: mentores, livros, amigos de caráter.",
+    "Perdoar não é aprovar. É soltar um peso que não é seu.",
+    "Cada dia presente com seu filho quebra um pouco do ciclo.",
+    "Você não está atrasado. Está construindo do zero, e isso tem valor."
+   ],
+   "legenda": "Se você está quebrando um ciclo, você não está sozinho. 🤝"
+  },
+  {
+   "id": "K17",
+   "pilar": "L",
+   "titulo": "5 atitudes de um homem que protege a paz da casa",
+   "subtitulo": "proteger não é só força",
+   "itens": [
+    "Não traz o estresse do trabalho para a mesa do jantar.",
+    "Resolve a discussão no mesmo dia. Não dorme com raiva.",
+    "Escolhe com cuidado o que entra em casa: conteúdo, amizades, vícios.",
+    "Defende a esposa diante dos parentes quando é preciso.",
+    "Mantém a rotina das crianças mesmo quando está cansado."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K18",
+   "pilar": "C",
+   "titulo": "5 vícios silenciosos que roubam um homem",
+   "subtitulo": "e como cortar cada um",
+   "itens": [
+    "Celular na mão o tempo todo. Defina horários sem tela, principalmente em casa.",
+    "Reclamar de tudo. Troque cada reclamação por uma ação.",
+    "Adiar o que importa. Faça a tarefa mais difícil primeiro.",
+    "Comer e dormir mal. Seu corpo é a ferramenta que sustenta sua família.",
+    "Andar com quem te puxa para baixo. Você fica parecido com quem anda."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K19",
+   "pilar": "P",
+   "titulo": "Como corrigir um filho sem humilhar",
+   "subtitulo": "firmeza com respeito",
+   "itens": [
+    "Respire antes. Correção feita com raiva vira castigo, não ensino.",
+    "Fale do comportamento, nunca do valor dele: \"isso foi errado\", não \"você é um problema\".",
+    "Corrija em particular, nunca na frente dos amigos.",
+    "Explique o porquê e a consequência. Regra sem motivo não forma caráter.",
+    "Termine com um abraço. Ele precisa saber que o amor não está em jogo."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K20",
+   "pilar": "M",
+   "titulo": "5 maneiras de mostrar respeito à sua esposa",
+   "subtitulo": "no dia a dia, sem discurso",
+   "itens": [
+    "Consulte ela antes das decisões grandes. Casamento é parceria.",
+    "Nunca a corrija com deboche na frente dos outros.",
+    "Valorize o trabalho dela, dentro ou fora de casa.",
+    "Cumpra o que combinou, até nas pequenas coisas.",
+    "Proteja a intimidade do casal: problema de vocês não vira assunto de roda."
+   ],
+   "legenda": null
+  },
+  {
+   "id": "K21",
+   "pilar": "B",
+   "titulo": "Você é esse homem?",
+   "subtitulo": "5 sinais de que está no caminho certo",
+   "itens": [
+    "Você pensa na família antes de gastar com você.",
+    "Você pede desculpas, mesmo quando é difícil.",
+    "Você chega cansado e ainda encontra tempo para os seus.",
+    "Você mudou hábitos que viu errados a vida inteira.",
+    "Você quer ser melhor. Por isso chegou até aqui."
+   ],
+   "legenda": "Se você se viu em pelo menos 3, esse post é pra você. 🤝"
   }
  ]
 }
